@@ -8,3 +8,43 @@
 
 # Things that hold login tokens
 gh/hosts.yml
+
+# Claude Code, Codex and tool auth files (** also matches linux/claude/)
+**/settings.local.json
+**/*.local.json
+.claude.json
+history.jsonl
+auth.json
+.codex/auth.json
+
+# Secrets and keys
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+id_*
+*credentials*.json
+.netrc
+.npmrc
+.ssh/
+
+# Installer backups (all naming styles)
+*.bak-*
+*.orig
+.dotfiles-backup/
+
+# Machine-specific git identity
+.gitconfig.local
+
+# Editor, OS, Python, logs
+*.swp
+*~
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
+*.log
+tmp/

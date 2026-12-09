@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="t d">
+  <title id="t">dotfiles</title>
+  <desc id="d">Banner for the dotfiles repository: a shell prompt line, the name dotfiles, the line One calm setup for macOS and Linux, and a strip of the fourteen Catppuccin Latte accent colours.</desc>
+  <rect x="2" y="2" width="956" height="236" rx="18" fill="#eff1f5"/>
+  <rect x="12" y="12" width="936" height="216" rx="14" fill="none" stroke="#7c7f93" stroke-width="1.5"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="48" y="60" font-size="24" fill="#4c4f69"><tspan fill="#8839ef">~/dotfiles $</tspan> ls</text>
+    <text x="912" y="60" font-size="24" text-anchor="end" fill="#5c5f77">Hat-7380</text>
+    <text x="48" y="124" font-size="64" font-weight="700" fill="#4c4f69">dotfiles</text>
+    <text x="48" y="158" font-size="24" fill="#5c5f77">One calm setup for macOS and Linux.</text>
+  </g>
+  <g stroke="#7c7f93" stroke-width="1.5">
+    <rect x="48" y="178" width="28" height="28" rx="6" fill="#dc8a78"/>
+    <rect x="86" y="178" width="28" height="28" rx="6" fill="#dd7878"/>
+    <rect x="124" y="178" width="28" height="28" rx="6" fill="#ea76cb"/>
+    <rect x="162" y="178" width="28" height="28" rx="6" fill="#8839ef"/>
+    <rect x="200" y="178" width="28" height="28" rx="6" fill="#d20f39"/>
+    <rect x="238" y="178" width="28" height="28" rx="6" fill="#e64553"/>
+    <rect x="276" y="178" width="28" height="28" rx="6" fill="#fe640b"/>
+    <rect x="314" y="178" width="28" height="28" rx="6" fill="#df8e1d"/>
+    <rect x="352" y="178" width="28" height="28" rx="6" fill="#40a02b"/>
+    <rect x="390" y="178" width="28" height="28" rx="6" fill="#179299"/>
+    <rect x="428" y="178" width="28" height="28" rx="6" fill="#04a5e5"/>
+    <rect x="466" y="178" width="28" height="28" rx="6" fill="#209fb5"/>
+    <rect x="504" y="178" width="28" height="28" rx="6" fill="#1e66f5"/>
+    <rect x="542" y="178" width="28" height="28" rx="6" fill="#7287fd"/>
+  </g>
+</svg>
